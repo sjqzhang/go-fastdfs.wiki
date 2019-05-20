@@ -1,9 +1,10 @@
+修改 nginx.conf 
+* 以下为关键代码，
+* 需要先自己申请好https证书
+* 安装godfs，启动
 
-nginx.conf
-
-
-
-`    upstream godfs {
+` 
+   upstream godfs {
         server 127.0.0.1:8080;
     }
 `
@@ -11,8 +12,7 @@ nginx.conf
 代理到https
 
 `
-	server
- {
+server  {
    listen      443 ssl http2;
   server_name  xxxx.com;
 
