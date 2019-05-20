@@ -1,0 +1,1 @@
+使用Java调用tus官方的tus-java-client进行断点续传时，默认是会存在一些坑的，具体都有哪些坑和怎么避免，请参考博客[Java使用tus-java-client断点续传的一些坑](https://my.oschina.net/succy/blog/3023991)
