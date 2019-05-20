@@ -144,6 +144,10 @@ public static void main(String[] args) {
     System.out.println(result);
 }
 ```
+
+很多朋友在群里面问道，Java是否能够通过流的方式上传文件到go-fastdfs，上述例子只是一个简单的通过读取本地文件系统的文件并且上传到go-fastdfs，因此，很多朋友以为只能够先上传到应用服务器的文件系统，再通过此方式上传到go-fastdfs，其实并不是，也是可以直接读取前端上传过来的文件流一步上传到go-fastdfs。以下文章提供了三种常用的http客户端在SpringMVC/SpringBoot的控制器中，以流的方式上传文件到go-fastdfs.
+[Java流式上传示例博客](https://my.oschina.net/succy/blog/3026812)
+
 [更多语言请参考](https://github.com/sjqzhang/go-fastdfs/blob/master/doc/upload.md)
 
 # 断点续传示例
