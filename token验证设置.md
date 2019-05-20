@@ -1,6 +1,6 @@
 
-1. 先写好你的token验证文件,如网址: https://xxx.com/v1/tokens,验证系统返回的 auth_token 
-  以下代码供参考:
+1. 先写好你的token验证文件,如网址: https://xxx.com/v1/tokens,  用来验证系统返回的 auth_token 参数。 
+          以下代码供参考:
  
 
           if ($auth_token  == '123'} {
