@@ -36,3 +36,11 @@
             proxy_pass http://godfs;
         }
         }
+
+
+* 集群配置可以直接使用https进行设置,如你已经配置好 https://files1.xxx.com https://files2.xxx.com https://files3.xxx.com 三台服务器，分别启动 gofastdfs ，然后分别在三台服务器编辑配置文件： vi cfg\cfg.json
+
+        "peers": ["https://files1.xxx.com","https://files2.xxx.com","https://files3.xxx.com"]
+
+
+* https 集群就配置好了
