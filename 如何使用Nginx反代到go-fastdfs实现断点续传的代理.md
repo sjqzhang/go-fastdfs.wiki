@@ -1,0 +1,1 @@
+对于混合云的用户，很大程度是需要使用反向代理来访问私有云的服务，针对这种情况，一般的反代是否满足go-fastdfs的断点续传呢？如果需要进行反向代理进行断点续传，该怎么样配置nginx呢？甚至有的用户还想要使用SpringCloud等微服务生态里面的api网关进行反代的，例如zuul或者spring-gateway等，又该如何配置呢？请参考博客[使用nginx反代到go-fastdfs实现断点续传](https://my.oschina.net/succy/blog/3052133)。针对后面说的SpringCloud生态，也可以参考nginx的配置进行配置，具体还有所取决于使用的http客户端是什么，httpclient和okhttp有所不同。
