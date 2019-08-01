@@ -28,3 +28,5 @@ net.netfilter.nf_conntrack_tcp_timeout_fin_wait = 120
 net.netfilter.nf_conntrack_tcp_timeout_time_wait = 120
 
 ```
+
+修改完参数要重启go-fastdfs
