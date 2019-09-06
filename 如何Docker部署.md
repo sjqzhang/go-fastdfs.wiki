@@ -9,6 +9,6 @@
     一、拉取镜像
     docker pull sjqzhang/go-fastdfs
     二、运行容器
-    docker run --name fastdfs -v /data/fastdfs_data:/data -e GO_FASTDFS_DIR=/data fastdfs 
+    docker run --name fastdfs -v /data/fastdfs_data:/data -p 8080:8080 -e GO_FASTDFS_DIR=/data sjqzhang/go-fastdfs
 
 ```
